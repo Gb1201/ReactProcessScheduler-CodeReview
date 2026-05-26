@@ -1,3 +1,5 @@
+//Review
+
 export default function Fcfs(processos) {
     if (!Array.isArray(processos)) {
         console.error('Esperado um array de processos.');
